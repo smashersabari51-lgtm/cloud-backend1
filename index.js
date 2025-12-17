@@ -9,7 +9,7 @@ connectdb();
 const app = express();
 
 app.use(cors({
-  origin: 'http://localhost:5173',
+  origin: 'http://3.108.59.158:5001',
   credentials: true
 }));
 app.use(express.json());
@@ -20,3 +20,4 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
+
